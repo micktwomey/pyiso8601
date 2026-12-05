@@ -78,8 +78,8 @@ def FixedOffset(
 
 def parse_timezone(
     matches: typing.Dict[str, str],
-    default_timezone: typing.Optional[datetime.timezone] = UTC,
-) -> typing.Optional[datetime.timezone]:
+    default_timezone: typing.Optional[datetime.tzinfo] = UTC,
+) -> typing.Optional[datetime.tzinfo]:
     """Parses ISO 8601 time zone specs into tzinfo offsets"""
     tz = matches.get("timezone", None)
     if tz == "Z":
@@ -100,7 +100,7 @@ def parse_timezone(
 
 
 def parse_date(
-    datestring: str, default_timezone: typing.Optional[datetime.timezone] = UTC
+    datestring: str, default_timezone: typing.Optional[datetime.tzinfo] = UTC
 ) -> datetime.datetime:
     """Parses ISO 8601 dates into datetime objects
 
