@@ -47,8 +47,7 @@ ISO8601_REGEX = re.compile(
                         (
                             (?P<tz_sign>[-+])
                             (?P<tz_hour>[0-9]{2})
-                            :{0,1}
-                            (?P<tz_minute>[0-9]{2}){0,1}
+                            (?::?(?P<tz_minute>[0-9]{2}))?
                         )
                     ){0,1}
                 ){0,1}
