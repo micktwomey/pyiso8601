@@ -49,6 +49,8 @@ def test_parse_utc_different_default() -> None:
         ("131015", "Unable to parse date string"),
         ("20141", "Unable to parse date string"),
         ("201402", "Unable to parse date string"),
+        ("2013-10-15T22:30+04:", "Unable to parse date string"),
+        ("2013-10-15T1130-07:", "Unable to parse date string"),
         (
             "2007-06-23X06:40:34.00Z",
             "Unable to parse date string",
